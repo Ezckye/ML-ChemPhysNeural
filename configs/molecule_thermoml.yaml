@@ -1,0 +1,12 @@
+# Real data: NIST ThermoML archive, built by scripts/build_thermoml.py.
+# Family labels are provisional (rule-based); see PLAN.md.
+mode: molecule
+data: data/processed/molecule_thermoml.csv
+group_column: family
+targets: [boiling_point_K, viscosity_mPa_s, thermal_conductivity_W_mK, dielectric_constant, density_kg_m3]
+log_targets: [viscosity_mPa_s]
+featurizer:
+  smiles_column: smiles
+  numeric: [temperature_K]
+split: {train: 0.70, val: 0.15, seed: 0}
+mlp: {hidden: 256, layers: 4, lr: 0.001, batch_size: 128, max_epochs: 300, patience: 30, seeds: 5}

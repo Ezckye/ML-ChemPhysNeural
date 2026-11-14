@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    { "name": "Train: molecule mode", "type": "debugpy", "request": "launch", "module": "coolml.train",
+      "args": ["--config", "configs/molecule.yaml"], "cwd": "${workspaceFolder}", "justMyCode": true },
+    { "name": "Train: formulation mode", "type": "debugpy", "request": "launch", "module": "coolml.train",
+      "args": ["--config", "configs/formulation.yaml"], "cwd": "${workspaceFolder}", "justMyCode": true },
+    { "name": "Train: molecule mode (ThermoML)", "type": "debugpy", "request": "launch", "module": "coolml.train",
+      "args": ["--config", "configs/molecule_thermoml.yaml"], "cwd": "${workspaceFolder}", "justMyCode": true },
+    { "name": "Rebuild ThermoML table", "type": "debugpy", "request": "launch",
+      "program": "scripts/build_thermoml.py", "cwd": "${workspaceFolder}" },
+    { "name": "Regenerate synthetic data", "type": "debugpy", "request": "launch",
+      "program": "scripts/make_synthetic.py", "cwd": "${workspaceFolder}" }
+  ]
+}

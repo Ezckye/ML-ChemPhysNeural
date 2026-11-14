@@ -1,0 +1,10 @@
+mode: formulation
+data: data/synthetic/formulation_SYNTHETIC.csv
+group_column: family
+targets: [thermal_conductivity_W_mK, viscosity_mPa_s, corrosion_rate_um_yr]
+log_targets: [viscosity_mPa_s]
+featurizer:
+  numeric: [glycol_fraction, pH, inhibitor_wt_pct, water_conductivity_uS_cm, temperature_K]
+  categorical: [base_fluid]
+split: {train: 0.70, val: 0.15, seed: 0}
+mlp: {hidden: 256, layers: 4, lr: 0.001, batch_size: 64, max_epochs: 300, patience: 30, seeds: 5}

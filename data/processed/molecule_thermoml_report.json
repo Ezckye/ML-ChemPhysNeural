@@ -1,0 +1,339 @@
+{
+ "filters": {
+  "viscosity_mPa_s": {
+   "all_phases": 27155,
+   "liquid": 24951,
+   "has_temperature_and_positive": 24951,
+   "dropped_high_or_low_pressure": 11797,
+   "dropped_pressure_unstated": 0,
+   "kept_measurements": 13154,
+   "kept_compounds": 510,
+   "kept_rows_after_pooling": 4617
+  },
+  "thermal_conductivity_W_mK": {
+   "all_phases": 20015,
+   "liquid": 10026,
+   "has_temperature_and_positive": 10026,
+   "dropped_high_or_low_pressure": 8032,
+   "dropped_pressure_unstated": 0,
+   "kept_measurements": 1994,
+   "kept_compounds": 129,
+   "kept_rows_after_pooling": 1078
+  },
+  "dielectric_constant": {
+   "all_phases": 1653,
+   "liquid": 1570,
+   "has_temperature_and_positive": 1570,
+   "dropped_high_or_low_pressure": 777,
+   "dropped_pressure_unstated": 0,
+   "kept_measurements": 793,
+   "kept_compounds": 71,
+   "kept_rows_after_pooling": 468
+  },
+  "density_kg_m3": {
+   "all_phases": 142814,
+   "liquid": 130196,
+   "has_temperature_and_positive": 130196,
+   "dropped_high_or_low_pressure": 98586,
+   "dropped_pressure_unstated": 0,
+   "kept_measurements": 31610,
+   "kept_compounds": 957,
+   "kept_rows_after_pooling": 8157
+  }
+ },
+ "notes": [],
+ "species_dropped": {
+  "unparseable": 2,
+  "charged_or_multifragment": 2075,
+  "no_carbon": 60
+ },
+ "boiling_point": {
+  "compounds_direct": 220,
+  "compounds_interpolated": 220,
+  "compounds_with_no_other_property": 135
+ },
+ "rows": 9387,
+ "compounds": 1133,
+ "labels_per_target": {
+  "boiling_point_K": {
+   "rows": 3552,
+   "compounds": 440
+  },
+  "viscosity_mPa_s": {
+   "rows": 4617,
+   "compounds": 510
+  },
+  "thermal_conductivity_W_mK": {
+   "rows": 1078,
+   "compounds": 129
+  },
+  "dielectric_constant": {
+   "rows": 468,
+   "compounds": 71
+  },
+  "density_kg_m3": {
+   "rows": 8157,
+   "compounds": 957
+  }
+ },
+ "families": {
+  "ester": {
+   "rows": 2152,
+   "compounds": 221
+  },
+  "alkane": {
+   "rows": 1062,
+   "compounds": 93
+  },
+  "amine": {
+   "rows": 795,
+   "compounds": 101
+  },
+  "halogenated": {
+   "rows": 705,
+   "compounds": 101
+  },
+  "alcohol": {
+   "rows": 703,
+   "compounds": 77
+  },
+  "ether": {
+   "rows": 589,
+   "compounds": 72
+  },
+  "hydrofluoro": {
+   "rows": 505,
+   "compounds": 77
+  },
+  "polyol": {
+   "rows": 423,
+   "compounds": 32
+  },
+  "aromatic_hydrocarbon": {
+   "rows": 387,
+   "compounds": 49
+  },
+  "carbonyl": {
+   "rows": 284,
+   "compounds": 52
+  },
+  "other_heteroatom": {
+   "rows": 279,
+   "compounds": 58
+  },
+  "glycol_ether": {
+   "rows": 263,
+   "compounds": 24
+  },
+  "carboxylic_acid": {
+   "rows": 217,
+   "compounds": 23
+  },
+  "nitrogen_other": {
+   "rows": 180,
+   "compounds": 24
+  },
+  "amide": {
+   "rows": 170,
+   "compounds": 21
+  },
+  "unsaturated_hydrocarbon": {
+   "rows": 162,
+   "compounds": 32
+  },
+  "nitrile": {
+   "rows": 124,
+   "compounds": 14
+  },
+  "perfluoro": {
+   "rows": 121,
+   "compounds": 20
+  },
+  "siloxane": {
+   "rows": 102,
+   "compounds": 9
+  },
+  "organosilicon": {
+   "rows": 71,
+   "compounds": 17
+  },
+  "oxygen_other": {
+   "rows": 57,
+   "compounds": 7
+  },
+  "nitro": {
+   "rows": 36,
+   "compounds": 9
+  }
+ },
+ "archive": {
+  "file": "ThermoML.v2020-09-30.tgz",
+  "pure_measurements": 563711,
+  "unparseable_files": [
+   "10.1016/j.fluid.2018.07.020.xml",
+   "10.1016/j.fluid.2018.07.021.xml"
+  ],
+  "water_glycol_binary_points": [
+   [
+    "ethylene glycol",
+    "Mass density, kg/m3",
+    908
+   ],
+   [
+    "propylene glycol",
+    "Mass density, kg/m3",
+    611
+   ],
+   [
+    "ethylene glycol",
+    "Speed of sound, m/s",
+    460
+   ],
+   [
+    "ethylene glycol",
+    "Viscosity, Pa*s",
+    302
+   ],
+   [
+    "propylene glycol",
+    "Viscosity, Pa*s",
+    264
+   ],
+   [
+    "propylene glycol",
+    "Speed of sound, m/s",
+    242
+   ],
+   [
+    "ethylene glycol",
+    "Excess molar volume, m3/mol",
+    135
+   ],
+   [
+    "ethylene glycol",
+    "Surface tension liquid-gas, N/m",
+    125
+   ],
+   [
+    "propylene glycol",
+    "Excess molar volume, m3/mol",
+    114
+   ],
+   [
+    "ethylene glycol",
+    "Molar heat capacity at constant pressure, J/K/mol",
+    95
+   ],
+   [
+    "ethylene glycol",
+    "Vapor or sublimation pressure, kPa",
+    90
+   ],
+   [
+    "propylene glycol",
+    "Excess molar heat capacity, J/K/mol",
+    85
+   ],
+   [
+    "propylene glycol",
+    "Surface tension liquid-gas, N/m",
+    84
+   ],
+   [
+    "propylene glycol",
+    "Refractive index (Na D-line)",
+    81
+   ],
+   [
+    "ethylene glycol",
+    "Refractive index (Na D-line)",
+    80
+   ],
+   [
+    "ethylene glycol",
+    "Excess molar heat capacity, J/K/mol",
+    79
+   ],
+   [
+    "ethylene glycol",
+    "Boiling temperature at pressure P, K",
+    74
+   ],
+   [
+    "propylene glycol",
+    "Vapor or sublimation pressure, kPa",
+    73
+   ],
+   [
+    "ethylene glycol",
+    "Specific volume, m3/kg",
+    65
+   ],
+   [
+    "propylene glycol",
+    "Specific volume, m3/kg",
+    65
+   ],
+   [
+    "ethylene glycol",
+    "Binary diffusion coefficient, m2/s",
+    44
+   ],
+   [
+    "propylene glycol",
+    "Excess molar enthalpy (molar enthalpy of mixing), kJ/mol",
+    36
+   ],
+   [
+    "ethylene glycol",
+    "Partial molar volume, m3/mol",
+    35
+   ],
+   [
+    "ethylene glycol",
+    "Relative permittivity at zero frequency",
+    35
+   ],
+   [
+    "propylene glycol",
+    "Molar heat capacity at constant pressure, J/K/mol",
+    34
+   ],
+   [
+    "propylene glycol",
+    "Partial molar volume, m3/mol",
+    33
+   ],
+   [
+    "propylene glycol",
+    "Relative permittivity at zero frequency",
+    28
+   ],
+   [
+    "propylene glycol",
+    "Thermal conductivity, W/m/K",
+    25
+   ],
+   [
+    "ethylene glycol",
+    "Mole fraction",
+    25
+   ],
+   [
+    "ethylene glycol",
+    "Thermal conductivity, W/m/K",
+    19
+   ],
+   [
+    "ethylene glycol",
+    "Excess molar enthalpy (molar enthalpy of mixing), kJ/mol",
+    13
+   ],
+   [
+    "propylene glycol",
+    "Solid-liquid equilibrium temperature, K",
+    5
+   ]
+  ]
+ }
+}

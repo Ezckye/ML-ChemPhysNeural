@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "coolml"
+version = "0.0.1"
+description = "Coolant property models: shared skeleton for molecule and formulation modes"
+requires-python = ">=3.11"
+dependencies = ["numpy", "pandas", "scikit-learn", "torch", "rdkit", "pyyaml"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+graph = ["torch-geometric"]          # M1 graph network
+atomic = ["ase", "fairchem-core"]    # UMA descriptors; checkpoints are licence-gated
+fields = ["nvidia-physicsnemo"]      # M3, optional
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

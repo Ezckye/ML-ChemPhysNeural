@@ -1,0 +1,10 @@
+mode: molecule
+data: data/synthetic/molecule_SYNTHETIC.csv
+group_column: family
+targets: [boiling_point_K, viscosity_mPa_s]
+log_targets: [viscosity_mPa_s]
+featurizer:
+  smiles_column: smiles
+  numeric: [temperature_K]
+split: {train: 0.70, val: 0.15, seed: 0}
+mlp: {hidden: 256, layers: 4, lr: 0.001, batch_size: 64, max_epochs: 300, patience: 30, seeds: 5}
